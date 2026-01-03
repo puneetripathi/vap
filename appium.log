@@ -1,0 +1,327 @@
+2026-01-02 21:38:52:414 [Appium] Welcome to Appium v3.1.2
+2026-01-02 21:38:52:416 [Appium] Non-default server args:
+2026-01-02 21:38:52:417 [Appium] { address: '127.0.0.1', useDrivers: [ 'uiautomator2' ] }
+2026-01-02 21:38:52:418 [Appium] The autodetected Appium home path: C:\Users\Puneet\.appium
+2026-01-02 21:38:52:418 [Appium] Attempting to load driver uiautomator2...
+2026-01-02 21:38:52:420 [Appium] Requiring driver at C:\Users\Puneet\.appium\node_modules\appium-uiautomator2-driver\build\lib\index.js
+2026-01-02 21:38:53:791 [Appium] AndroidUiautomator2Driver has been successfully loaded in 1.372s
+2026-01-02 21:38:53:850 [Appium] Appium REST http interface listener started on http://127.0.0.1:4723
+2026-01-02 21:38:53:851 [Appium] Available drivers:
+2026-01-02 21:38:53:852 [Appium]   - uiautomator2@6.7.8 (automationName 'UiAutomator2')
+2026-01-02 21:38:53:853 [Appium] No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+2026-01-02 21:39:01:614 [HTTP] --> POST /session {"capabilities":{"alwaysMatch":{"platformName":"Android","appium:automationName":"UiAutomator2","appium:deviceName":"Android Device","appium:disableHiddenApiPolicy":true,"appium:ignoreHiddenApiPolicyError":true,"appium:newCommandTimeout":3600,"appium:ensureWebviewsHavePages":true,"appium:nativeWebScreenshot":true,"appium:connectHardwareKeyboard":true},"firstMatch":[{}]}}
+2026-01-02 21:39:01:621 [AppiumDriver@799a] Calling AppiumDriver.createSession() with args: [{"alwaysMatch":{"platformName":"Android","appium:automationName":"UiAutomator2","appium:deviceName":"Android Device","appium:disableHiddenApiPolicy":true,"appium:ignoreHiddenApiPolicyError":true,"appium:newCommandTimeout":3600,"appium:ensureWebviewsHavePages":true,"appium:nativeWebScreenshot":true,"appium:connectHardwareKeyboard":true},"firstMatch":[{}]},{"alwaysMatch":{"platformName":"Android","appium:automationName":"UiAutomator2","appium:deviceName":"Android Device","appium:disableHiddenApiPolicy":true,"appium:ignoreHiddenApiPolicyError":true,"appium:newCommandTimeout":3600,"appium:ensureWebviewsHavePages":true,"appium:nativeWebScreenshot":true,"appium:connectHardwareKeyboard":true},"firstMatch":[{}]},{"alwaysMatch":{"platformName":"Android","appium:automationName":"UiAutomator2","appium:deviceName":"Android Device","appium:disableHiddenApiPolicy":true,"appium:ignoreHiddenApiPolicyError":true,"appium:newCommandTimeout":3600,"appium:ensureWebviewsHavePages":true,"appium:nativeWebScreenshot":true,"appium...
+2026-01-02 21:39:01:633 [AppiumDriver@799a] Event 'newSessionRequested' logged at 1767389941630 (03:09:01 GMT+0530 (India Standard Time))
+2026-01-02 21:39:01:680 [Appium] Attempting to find matching driver for automationName 'UiAutomator2' and platformName 'Android'
+2026-01-02 21:39:01:683 [Appium] The 'uiautomator2' driver was installed and matched caps.
+2026-01-02 21:39:01:683 [Appium] Will require it at C:\Users\Puneet\.appium\node_modules\appium-uiautomator2-driver
+2026-01-02 21:39:01:690 [Appium] Requiring driver at C:\Users\Puneet\.appium\node_modules\appium-uiautomator2-driver\build\lib\index.js
+2026-01-02 21:39:01:691 [AppiumDriver@799a] Appium v3.1.2 creating new AndroidUiautomator2Driver (v6.7.8) session
+2026-01-02 21:39:01:695 [AppiumDriver@799a] Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+2026-01-02 21:39:01:696 [AppiumDriver@799a] Appium's BaseDriver version is 10.1.2
+2026-01-02 21:39:01:696 [AppiumDriver@799a] AndroidUiautomator2Driver's BaseDriver version is 10.1.2
+2026-01-02 21:39:01:733 [38;5;-58m[AndroidUiautomator2Driver@9224] 
+2026-01-02 21:39:01:735 [38;5;-58m[AndroidUiautomator2Driver@9224] Creating session with W3C capabilities: {
+  "alwaysMatch": {
+    "platformName": "Android",
+    "appium:automationName": "UiAutomator2",
+    "appium:deviceName": "Android Device",
+    "appium:disableHiddenApiPolicy": true,
+    "appium:ignoreHiddenApiPolicyError": true,
+    "appium:newCommandTimeout": 3600,
+    "appium:ensureWebviewsHavePages": true,
+    "appium:nativeWebScreenshot": true,
+    "appium:connectHardwareKeyboard": true
+  },
+  "firstMatch": [
+    {}
+  ]
+}
+2026-01-02 21:39:01:765 [38;5;-58m[AndroidUiautomator2Driver@9224] The following provided capabilities were not recognized by this driver:
+2026-01-02 21:39:01:766 [38;5;-58m[AndroidUiautomator2Driver@9224]   disableHiddenApiPolicy
+2026-01-02 21:39:01:767 [38;5;-58m[AndroidUiautomator2Driver@9224]   connectHardwareKeyboard
+2026-01-02 21:39:01:769 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Session created with session id: dd6993ab-22dc-4a3a-a725-5756d4538a79
+2026-01-02 21:39:01:821 [dd6993ab][ADB] Found 1 'build-tools' folders under 'C:\Users\Puneet\AppData\Local\Android\Sdk' (newest first):
+2026-01-02 21:39:01:822 [dd6993ab][ADB]     C:\Users\Puneet\AppData\Local\Android\Sdk\build-tools\34.0.0
+2026-01-02 21:39:01:823 [dd6993ab][ADB] Using 'adb.exe' from 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+2026-01-02 21:39:01:826 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 start-server'
+2026-01-02 21:39:01:902 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Retrieving device list
+2026-01-02 21:39:01:903 [dd6993ab][ADB] Trying to find connected Android devices
+2026-01-02 21:39:01:904 [dd6993ab][ADB] Getting connected devices
+2026-01-02 21:39:02:480 [dd6993ab][ADB] Connected devices: [{"udid":"106cdf29","state":"device"}]
+2026-01-02 21:39:02:481 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Using device: 106cdf29
+2026-01-02 21:39:02:488 [dd6993ab][ADB] Using 'adb.exe' from 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+2026-01-02 21:39:02:489 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 start-server'
+2026-01-02 21:39:02:537 [dd6993ab][ADB] Setting device id to 106cdf29
+2026-01-02 21:39:02:537 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Neither 'app' nor 'appPackage' was set. Starting UiAutomator2 without the target application
+2026-01-02 21:39:02:539 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell getprop ro.build.version.sdk'
+2026-01-02 21:39:02:663 [dd6993ab][ADB] Current device property 'ro.build.version.sdk': 30
+2026-01-02 21:39:02:666 [dd6993ab][ADB] Getting device platform version
+2026-01-02 21:39:02:667 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell getprop ro.build.version.release'
+2026-01-02 21:39:02:789 [dd6993ab][ADB] Current device property 'ro.build.version.release': 11
+2026-01-02 21:39:02:790 [dd6993ab][ADB] Device API level: 30
+2026-01-02 21:39:02:791 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Relaxing hidden api policy
+2026-01-02 21:39:02:792 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell 'settings put global hidden_api_policy_pre_p_apps 1;settings put global hidden_api_policy_p_apps 1;settings put global hidden_api_policy 1''
+2026-01-02 21:39:02:825 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Pushing settings apk to the device...
+2026-01-02 21:39:02:830 [dd6993ab][ADB] Getting package info for 'io.appium.settings'
+2026-01-02 21:39:02:831 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell dumpsys package io.appium.settings'
+2026-01-02 21:39:03:091 [dd6993ab][ADB] Failed to set setting keys 'hidden_api_policy_pre_p_apps,hidden_api_policy_p_apps,hidden_api_policy' to '1'. Original error: Error executing adbExec. Original error: 'Command ''C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s 106cdf29 shell 'settings put global hidden_api_policy_pre_p_apps 1;settings put global hidden_api_policy_p_apps 1;settings put global hidden_api_policy 1'' exited with code 255'; Command output: 
+Exception occurred while executing 'put':
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+	at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2393)
+	at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1428)
+	at com.android.providers.settings.SettingsProvider.insertGlobalSetting(SettingsProvider.java:1382)
+	at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:516)
+	at android.content.ContentProvider.call(ContentProvider.java:2448)
+	at android.content.ContentProvider$Transport.call(ContentProvider.java:517)
+	at com.android.providers.settings.SettingsService$MyShellCommand.putForUser(SettingsService.java:375)
+	at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:277)
+	at android.os.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:98)
+	at android.os.ShellCommand.exec(ShellCommand.java:44)
+	at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+	at android.os.Binder.shellCommand(Binder.java:936)
+	at android.os.Binder.onTransact(Binder.java:820)
+	at android.os.Binder.execTransactInternal(Binder.java:1166)
+	at android.os.Binder.execTransact(Binder.java:1130)
+
+Exception occurred while executing 'put':
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+	at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2393)
+	at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1428)
+	at com.android.providers.settings.SettingsProvider.insertGlobalSetting(SettingsProvider.java:1382)
+	at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:516)
+	at android.content.ContentProvider.call(ContentProvider.java:2448)
+	at android.content.ContentProvider$Transport.call(ContentProvider.java:517)
+	at com.android.providers.settings.SettingsService$MyShellCommand.putForUser(SettingsService.java:375)
+	at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:277)
+	at android.os.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:98)
+	at android.os.ShellCommand.exec(ShellCommand.java:44)
+	at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+	at android.os.Binder.shellCommand(Binder.java:936)
+	at android.os.Binder.onTransact(Binder.java:820)
+	at android.os.Binder.execTransactInternal(Binder.java:1166)
+	at android.os.Binder.execTransact(Binder.java:1130)
+
+Exception occurred while executing 'put':
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+	at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2393)
+	at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1428)
+	at com.android.providers.settings.SettingsProvider.insertGlobalSetting(SettingsProvider.java:1382)
+	at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:516)
+	at android.content.ContentProvider.call(ContentProvider.java:2448)
+	at android.content.ContentProvider$Transport.call(ContentProvider.java:517)
+	at com.android.providers.settings.SettingsService$MyShellCommand.putForUser(SettingsService.java:375)
+	at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:277)
+	at android.os.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:98)
+	at android.os.ShellCommand.exec(ShellCommand.java:44)
+	at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+	at android.os.Binder.shellCommand(Binder.java:936)
+	at android.os.Binder.onTransact(Binder.java:820)
+	at android.os.Binder.execTransactInternal(Binder.java:1166)
+	at android.os.Binder.execTransact(Binder.java:1130)
+
+2026-01-02 21:39:03:139 [dd6993ab][ADB] Using 'aapt2.exe' from 'C:\Users\Puneet\AppData\Local\Android\Sdk\build-tools\34.0.0\aapt2.exe'
+2026-01-02 21:39:03:140 [dd6993ab][ADB] Reading package manifest: ''C:\Users\Puneet\AppData\Local\Android\Sdk\build-tools\34.0.0\aapt2.exe' dump badging 'C:\Users\Puneet\.appium\node_modules\appium-uiautomator2-driver\node_modules\io.appium.settings\apks\settings_apk-debug.apk''
+2026-01-02 21:39:03:184 [dd6993ab][ADB] The version name of the installed 'io.appium.settings' is greater or equal to the application version name ('7.0.8' >= '7.0.8')
+2026-01-02 21:39:03:186 [dd6993ab][ADB] There is no need to install/upgrade 'C:\Users\Puneet\.appium\node_modules\appium-uiautomator2-driver\node_modules\io.appium.settings\apks\settings_apk-debug.apk'
+2026-01-02 21:39:03:187 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell dumpsys activity services io.appium.settings'
+2026-01-02 21:39:03:311 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] io.appium.settings is already running. There is no need to reset its permissions.
+2026-01-02 21:39:03:312 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell appops set io.appium.settings android:mock_location allow'
+2026-01-02 21:39:03:329 [dd6993ab][Logcat] Starting logs capture with command: 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s 106cdf29 logcat -v threadtime
+2026-01-02 21:39:03:489 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Unable to set mock location for app 'io.appium.settings': Error executing adbExec. Original error: 'Command ''C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s 106cdf29 shell appops set io.appium.settings android\:mock_location allow' exited with code 255'; Command output: 
+Exception occurred while executing 'set':
+java.lang.SecurityException: uid 2000 does not have android.permission.MANAGE_APP_OPS_MODES.
+	at android.app.ContextImpl.enforce(ContextImpl.java:2072)
+	at android.app.ContextImpl.enforcePermission(ContextImpl.java:2081)
+	at com.android.server.appop.AppOpsService.enforceManageAppOpsModes(AppOpsService.java:2217)
+	at com.android.server.appop.AppOpsService.setMode(AppOpsService.java:2490)
+	at com.android.server.appop.AppOpsService.setMode(AppOpsService.java:2485)
+	at com.android.server.appop.AppOpsService.onShellCommand(AppOpsService.java:4792)
+	at com.android.server.appop.AppOpsService$Shell.onCommand(AppOpsService.java:4561)
+	at android.os.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:98)
+	at android.os.ShellCommand.exec(ShellCommand.java:44)
+	at com.android.server.appop.AppOpsService.onShellCommand(AppOpsService.java:4733)
+	at android.os.Binder.shellCommand(Binder.java:936)
+	at android.os.Binder.onTransact(Binder.java:820)
+	at com.android.internal.app.IAppOpsService$Stub.onTransact(IAppOpsService.java:1055)
+	at android.os.Binder.execTransactInternal(Binder.java:1166)
+	at android.os.Binder.execTransact(Binder.java:1130)
+
+2026-01-02 21:39:03:930 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Forwarding UiAutomator2 Server port 6790 to local port 8200
+2026-01-02 21:39:03:933 [dd6993ab][ADB] Forwarding system: 8200 to device: 6790
+2026-01-02 21:39:03:933 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 forward tcp:8200 tcp:6790'
+2026-01-02 21:39:03:999 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] UIA2Proxy options: {"server":"127.0.0.1","port":8200,"keepAlive":true,"scheme":"http","base":"","reqBasePath":"","sessionId":null,"timeout":240000}
+2026-01-02 21:39:04:000 [dd6993ab][ADB] Getting package info for 'io.appium.uiautomator2.server'
+2026-01-02 21:39:04:000 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell dumpsys package io.appium.uiautomator2.server'
+2026-01-02 21:39:04:009 [dd6993ab][ADB] Getting install status for io.appium.uiautomator2.server.test
+2026-01-02 21:39:04:010 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] No app capability. Assuming it is already on the device
+2026-01-02 21:39:04:010 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell cmd package list packages'
+2026-01-02 21:39:04:110 [dd6993ab][ADB] Reading package manifest: ''C:\Users\Puneet\AppData\Local\Android\Sdk\build-tools\34.0.0\aapt2.exe' dump badging 'C:\Users\Puneet\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-v9.9.0.apk''
+2026-01-02 21:39:04:129 [dd6993ab][ADB] 'io.appium.uiautomator2.server.test' is installed
+2026-01-02 21:39:04:159 [dd6993ab][ADB] The version name of the installed 'io.appium.uiautomator2.server' is greater or equal to the application version name ('9.9.0' >= '9.9.0')
+2026-01-02 21:39:04:160 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Server packages status: [{"installState":"sameVersionInstalled","appPath":"C:\\Users\\Puneet\\.appium\\node_modules\\appium-uiautomator2-driver\\node_modules\\appium-uiautomator2-server\\apks\\appium-uiautomator2-server-v9.9.0.apk","appId":"io.appium.uiautomator2.server"},{"installState":"sameVersionInstalled","appPath":"C:\\Users\\Puneet\\.appium\\node_modules\\appium-uiautomator2-driver\\node_modules\\appium-uiautomator2-server\\apks\\appium-uiautomator2-server-debug-androidTest.apk","appId":"io.appium.uiautomator2.server.test"}]
+2026-01-02 21:39:04:161 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Server packages are not going to be (re)installed
+2026-01-02 21:39:04:162 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Waiting up to 30000ms for services to be available
+2026-01-02 21:39:04:162 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell pm list instrumentation'
+2026-01-02 21:39:04:274 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Instrumentation target 'io.appium.uiautomator2.server.test/androidx.test.runner.AndroidJUnitRunner' is available
+2026-01-02 21:39:04:278 [dd6993ab][ADB] Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+2026-01-02 21:39:04:280 [dd6993ab][ADB] Got the following command chunks to execute: [["dumpsys","deviceidle","whitelist","+io.appium.settings",";","dumpsys","deviceidle","whitelist","+io.appium.uiautomator2.server",";","dumpsys","deviceidle","whitelist","+io.appium.uiautomator2.server.test",";"]]
+2026-01-02 21:39:04:281 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell dumpsys deviceidle whitelist +io.appium.settings ; dumpsys deviceidle whitelist +io.appium.uiautomator2.server ; dumpsys deviceidle whitelist +io.appium.uiautomator2.server.test ;'
+2026-01-02 21:39:04:479 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Performing shallow cleanup of automation leftovers
+2026-01-02 21:39:04:621 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] No obsolete sessions have been detected (socket hang up)
+2026-01-02 21:39:04:622 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell am force-stop io.appium.uiautomator2.server'
+2026-01-02 21:39:04:632 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell am force-stop io.appium.uiautomator2.server.test'
+2026-01-02 21:39:04:837 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Starting UIAutomator2 server 9.9.0
+2026-01-02 21:39:04:838 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Using UIAutomator2 server from 'C:\Users\Puneet\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-v9.9.0.apk' and test from 'C:\Users\Puneet\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-debug-androidTest.apk'
+2026-01-02 21:39:04:839 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Waiting up to 30000ms for UiAutomator2 to be online...
+2026-01-02 21:39:04:842 [dd6993ab][ADB] Creating ADB subprocess with args: ["-P","5037","-s","106cdf29","shell","am","instrument","-w","-e","disableAnalytics","true","io.appium.uiautomator2.server.test/androidx.test.runner.AndroidJUnitRunner"]
+2026-01-02 21:39:04:890 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Matched '/status' to command name 'getStatus'
+2026-01-02 21:39:04:899 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+2026-01-02 21:39:05:429 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] socket hang up
+2026-01-02 21:39:06:437 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Matched '/status' to command name 'getStatus'
+2026-01-02 21:39:06:440 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+2026-01-02 21:39:06:501 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] socket hang up
+2026-01-02 21:39:06:560 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] [Instrumentation] 
+2026-01-02 21:39:07:505 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Matched '/status' to command name 'getStatus'
+2026-01-02 21:39:07:507 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+2026-01-02 21:39:07:616 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Got response with status 200: {"sessionId":"None","value":{"build":{"version":"9.9.0","versionCode":244},"message":"UiAutomator2 Server is ready to accept commands","ready":true}}
+2026-01-02 21:39:07:618 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] The initialization of the instrumentation process took 2778ms
+2026-01-02 21:39:07:619 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Matched '/session' to command name 'createSession'
+2026-01-02 21:39:07:620 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Proxying [POST /session] to [POST http://127.0.0.1:8200/session] with body: {"capabilities":{"firstMatch":[{"platformName":"Android","automationName":"UiAutomator2","deviceName":"106cdf29","disableHiddenApiPolicy":true,"ignoreHiddenApiPolicyError":true,"newCommandTimeout":3600,"ensureWebviewsHavePages":true,"nativeWebScreenshot":true,"connectHardwareKeyboard":true,"platform":"LINUX","webStorageEnabled":false,"takesScreenshot":true,"javascriptEnabled":true,"databaseEnabled":false,"networkConnectionEnabled":true,"locationContextEnabled":false,"warnings":{},"desired":{"platformName":"Android","automationName":"UiAutomator2","deviceName":"Android Device","disableHiddenApiPolicy":true,"ignoreHiddenApiPolicyError":true,"newCommandTimeout":3600,"ensureWebviewsHavePages":true,"nativeWebScreenshot":true,"connectHardwareKeyboard":true},"deviceUDID":"106cdf29"}],"alwaysMatch":{}}}
+2026-01-02 21:39:07:673 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Got response with status 200: {"sessionId":"970ce5fc-d67a-4428-a608-6a17999f6d2d","value":{"capabilities":{"firstMatch":[{"platformName":"Android","automationName":"UiAutomator2","deviceName":"106cdf29","disableHiddenApiPolicy":true,"ignoreHiddenApiPolicyError":true,"newCommandTimeout":3600,"ensureWebviewsHavePages":true,"nativeWebScreenshot":true,"connectHardwareKeyboard":true,"platform":"LINUX","webStorageEnabled":false,"takesScreenshot":true,"javascriptEnabled":true,"databaseEnabled":false,"networkConnectionEnabled":true,"locationContextEnabled":false,"warnings":{},"desired":{"platformName":"Android","automationName":"UiAutomator2","deviceName":"Android Device","disableHiddenApiPolicy":true,"ignoreHiddenApiPolicyError":true,"newCommandTimeout":3600,"ensureWebviewsHavePages":true,"nativeWebScreenshot":true,"connectHardwareKeyboard":true},"deviceUDID":"106cdf29"}],"alwaysMatch":{}},"sessionId":"970ce5fc-d67a-4428-a608-6a17999f6d2d"}}
+2026-01-02 21:39:07:676 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Determined the downstream protocol as 'W3C'
+2026-01-02 21:39:07:693 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Proxying [GET /appium/device/pixel_ratio] to [GET http://127.0.0.1:8200/session/970ce5fc-d67a-4428-a608-6a17999f6d2d/appium/device/pixel_ratio] with no body
+2026-01-02 21:39:07:708 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Proxying [GET /appium/device/system_bars] to [GET http://127.0.0.1:8200/session/970ce5fc-d67a-4428-a608-6a17999f6d2d/appium/device/system_bars] with no body
+2026-01-02 21:39:07:722 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Proxying [GET /window/current/size] to [GET http://127.0.0.1:8200/session/970ce5fc-d67a-4428-a608-6a17999f6d2d/window/current/size] with no body
+2026-01-02 21:39:07:729 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Proxying [GET /appium/device/info] to [GET http://127.0.0.1:8200/session/970ce5fc-d67a-4428-a608-6a17999f6d2d/appium/device/info] with no body
+2026-01-02 21:39:07:731 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell dumpsys window'
+2026-01-02 21:39:07:745 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell dumpsys power'
+2026-01-02 21:39:07:814 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Got response with status 200: {"sessionId":"970ce5fc-d67a-4428-a608-6a17999f6d2d","value":3}
+2026-01-02 21:39:07:836 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Got response with status 200: {"sessionId":"970ce5fc-d67a-4428-a608-6a17999f6d2d","value":{"height":2340,"width":1080}}
+2026-01-02 21:39:07:841 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Got response with status 200: {"sessionId":"970ce5fc-d67a-4428-a608-6a17999f6d2d","value":{"statusBar":84}}
+2026-01-02 21:39:07:908 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Got response with status 200: {"sessionId":"970ce5fc-d67a-4428-a608-6a17999f6d2d","value":{"androidId":"e8e7e0fe5030e865","apiVersion":"30","bluetooth":{"state":"ON"},"brand":"realme","carrierName":"IND airtel","displayDensity":480,"locale":"en_GB","manufacturer":"realme","model":"RMX1992","networks":[{"capabilities":{"SSID":null,"linkDownBandwidthKbps":14,"linkUpstreamBandwidthKbps":14,"networkCapabilities":"NET_CAPABILITY_SUPL,NET_CAPABILITY_INTERNET,NET_CAPABILITY_NOT_RESTRICTED,NET_CAPABILITY_TRUSTED,NET_CAPABILITY_NOT_VPN,NET_CAPABILITY_VALIDATED,NET_CAPABILITY_NOT_CONGESTED,NET_CAPABILITY_NOT_SUSPENDED","signalStrength":null,"transportTypes":"TRANSPORT_CELLULAR"},"detailedState":"CONNECTED","extraInfo":"airtelgprs.com","isAvailable":true,"isConnected":true,"isFailover":false,"isRoaming":true,"state":"CONNECTED","subtype":18,"subtypeName":"IWLAN","type":0,"typeName":"MOBILE"},{"capabilities":{"SSID":null,"linkDownBandwidthKbps":14,"linkUpstreamBandwidthKbps":14,"networkCapabilities":"NET_CAPABILITY_IMS,NET_CAPABILITY_NOT_METERED,N...
+2026-01-02 21:39:07:932 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Screen already unlocked, doing nothing
+2026-01-02 21:39:07:935 [dd6993ab][AppiumDriver@799a] New AndroidUiautomator2Driver session created successfully, session dd6993ab-22dc-4a3a-a725-5756d4538a79 added to master session list
+2026-01-02 21:39:07:937 [dd6993ab][AppiumDriver@799a] Event 'newSessionStarted' logged at 1767389947937 (03:09:07 GMT+0530 (India Standard Time))
+2026-01-02 21:39:07:946 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Cached the protocol value 'W3C' for the new session dd6993ab-22dc-4a3a-a725-5756d4538a79
+2026-01-02 21:39:07:961 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Responding to client with driver.createSession() result: {"capabilities":{"platformName":"Android","automationName":"UiAutomator2","deviceName":"106cdf29","disableHiddenApiPolicy":true,"ignoreHiddenApiPolicyError":true,"newCommandTimeout":3600,"ensureWebviewsHavePages":true,"nativeWebScreenshot":true,"connectHardwareKeyboard":true,"platform":"LINUX","webStorageEnabled":false,"takesScreenshot":true,"javascriptEnabled":true,"databaseEnabled":false,"networkConnectionEnabled":true,"locationContextEnabled":false,"warnings":{},"desired":{"platformName":"Android","automationName":"UiAutomator2","deviceName":"Android Device","disableHiddenApiPolicy":true,"ignoreHiddenApiPolicyError":true,"newCommandTimeout":3600,"ensureWebviewsHavePages":true,"nativeWebScreenshot":true,"connectHardwareKeyboard":true},"deviceUDID":"106cdf29","pixelRatio":"3","statBarHeight":84,"viewportRect":{"left":0,"top":84,"width":1080,"height":2256},"deviceApiLevel":30,"platformVersion":"11","deviceManufacturer":"realme","deviceModel":"RMX1992","deviceScreenSize":"1080x2340","deviceScreenDensity":480}}
+2026-01-02 21:39:07:993 [dd6993ab][HTTP] <-- POST /session 200 6376 ms - 1085 
+2026-01-02 21:39:08:243 [dd6993ab][HTTP] --> GET /session/dd6993ab-22dc-4a3a-a725-5756d4538a79/appium/settings 
+2026-01-02 21:39:08:420 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Calling AppiumDriver.getSettings() with args: ["dd6993ab-22dc-4a3a-a725-5756d4538a79"]
+2026-01-02 21:39:08:450 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Matched '/appium/settings' to command name 'getSettings'
+2026-01-02 21:39:08:450 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Proxying [GET /appium/settings] to [GET http://127.0.0.1:8200/session/970ce5fc-d67a-4428-a608-6a17999f6d2d/appium/settings] with no body
+2026-01-02 21:39:08:548 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Got response with status 200: {"sessionId":"970ce5fc-d67a-4428-a608-6a17999f6d2d","value":{"allowInvisibleElements":false,"elementResponseAttributes":"name,text","snapshotMaxDepth":70,"includeA11yActionsInPageSource":false,"mjpegBilinearFiltering":false,"waitForSelectorTimeout":10000,"serverPort":6790,"ignoreUnimportantViews":false,"simpleBoundsCalculation":false,"enableNotificationListener":true,"limitXPathContextScope":true,"includeExtrasInPageSource":false,"normalizeTagNames":false,"trackScrollEvents":true,"scrollAcknowledgmentTimeout":200,"enableTopmostWindowFromActivePackage":false,"enableMultiWindows":false,"useResourcesForOrientationDetection":false,"currentDisplayId":0,"shouldUseCompactResponses":true,"wakeLockTimeout":86398020,"shutdownOnPowerDisconnect":true,"mjpegServerPort":7810,"mjpegScalingFactor":50,"alwaysTraversableViewClasses":"","disableIdLocatorAutocompletion":false,"enforceXPath1":false,"actionAcknowledgmentTimeout":3000,"mjpegServerScreenshotQuality":50,"keyInjectionDelay":0,"waitForIdleTimeout":10000,"mjpegServer...
+2026-01-02 21:39:08:549 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Responding to client with driver.getSettings() result: {"ignoreUnimportantViews":false,"allowInvisibleElements":false,"elementResponseAttributes":"name,text","snapshotMaxDepth":70,"includeA11yActionsInPageSource":false,"mjpegBilinearFiltering":false,"waitForSelectorTimeout":10000,"serverPort":6790,"simpleBoundsCalculation":false,"enableNotificationListener":true,"limitXPathContextScope":true,"includeExtrasInPageSource":false,"normalizeTagNames":false,"trackScrollEvents":true,"scrollAcknowledgmentTimeout":200,"enableTopmostWindowFromActivePackage":false,"enableMultiWindows":false,"useResourcesForOrientationDetection":false,"currentDisplayId":0,"shouldUseCompactResponses":true,"wakeLockTimeout":86398020,"shutdownOnPowerDisconnect":true,"mjpegServerPort":7810,"mjpegScalingFactor":50,"alwaysTraversableViewClasses":"","disableIdLocatorAutocompletion":false,"enforceXPath1":false,"actionAcknowledgmentTimeout":3000,"mjpegServerScreenshotQuality":50,"keyInjectionDelay":0,"waitForIdleTimeout":10000,"mjpegServerFramerate":10}
+2026-01-02 21:39:08:551 [dd6993ab][HTTP] <-- GET /session/dd6993ab-22dc-4a3a-a725-5756d4538a79/appium/settings 200 331 ms - 985 
+2026-01-02 21:39:08:709 [dd6993ab][HTTP] --> GET /session/dd6993ab-22dc-4a3a-a725-5756d4538a79/screenshot 
+2026-01-02 21:39:08:715 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Calling AppiumDriver.getScreenshot() with args: ["dd6993ab-22dc-4a3a-a725-5756d4538a79"]
+2026-01-02 21:39:08:720 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Matched '/screenshot' to command name 'getScreenshot'
+2026-01-02 21:39:08:724 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Proxying [GET /screenshot] to [GET http://127.0.0.1:8200/session/970ce5fc-d67a-4428-a608-6a17999f6d2d/screenshot] with no body
+2026-01-02 21:39:08:770 [dd6993ab][HTTP] --> GET /session/dd6993ab-22dc-4a3a-a725-5756d4538a79/window/rect 
+2026-01-02 21:39:08:785 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Calling AppiumDriver.getWindowRect() with args: ["dd6993ab-22dc-4a3a-a725-5756d4538a79"]
+2026-01-02 21:39:08:808 [dd6993ab][HTTP] --> GET /session/dd6993ab-22dc-4a3a-a725-5756d4538a79/source 
+2026-01-02 21:39:08:831 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Driver proxy active, passing request on via HTTP proxy
+2026-01-02 21:39:08:874 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Scheduling the 'proxyReqRes' command to the AndroidUiautomator2Driver commands queue. 1 queue item is already waiting for execution.
+2026-01-02 21:39:10:931 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Got response with status 200: {"sessionId":"970ce5fc-d67a-4428-a608-6a17999f6d2d","value":"iVBORw0KGgoAAAANSUhEUgAABDgAAAkkCAYAAAD508+vAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7L1LsyRJsib0qfkj4mRmPbrqNjPDDAiPDSLsYMUOYcGP4IfwA/g9iCCwAWEJIixgwWqEYUAQuchl+vat6srKzHNOPNzdlIU+zcLjZFZ1VXf1dHn3qYzwcLeHmprqp2pqavTbf/I3DAYYDAAAEQgEgAAAzHq/vyg9RaS34l/S36Gf88XMAEuN98r3d4gAfcbeq/KlKb8UaTcD1hNpHxEKEVAKirUrtc364V8LgQqhUEEpxdvh9PGy234xGFwZtVZUrgBH3/zdO6S0H2utqFtNNET0iRnMjFqNdixtKNGnGMegABklSL9rmbDyifx+1fYzV69PaB7Nl3u1GTehf0Epg9Msyrb6mq4KvbRs71dlpxVLZfpcfG5ImXlHx9Gff4HYNnbS5gIqwe9F78P5hLCuKy7nC56fn/H8/IzlunjV3i2i9E36KyMh98swYBwHTPMBD8cjjq9e4Xg8Yp5nlDKA7X86L5TJm37Ytxibfrzbi709LzAeEQgFVEp6KuYeCcMIrQajl80NuTeOI8ZxQBkGlDJgGAqGMmAYBozDgGEcMY0jpnHCPE+YphnjOMoz44BxkHvzPPtv4zBiGPXdaYryqR+7AhRK7EX6f5UJRCAqJqLAwiSoXKO/RDCWyfOs1g21VmxbRd02bHVDrQyuFZVlrmzrinVZsSwrlmXBuq5Y11XnUeLd9E7datRfgG2rWNarll9BjDSvASoFwzBgKAWlkI/sUKRfxNJWacuC6+WCy/mMy+mM8/mEy/mM5XrFuizYtg1cqzAYMYgIw0AYVOYZIbkytk3aY30hMIgQzynrmUwhlTFQOd3MTxsaCpka/IdmnIiKymDjv2Z0AUBouW3YagXXkEku+Yga...
+2026-01-02 21:39:10:933 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Proxying [GET /window/current/size] to [GET http://127.0.0.1:8200/session/970ce5fc-d67a-4428-a608-6a17999f6d2d/window/current/size] with no body
+2026-01-02 21:39:10:951 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Responding to client with driver.getScreenshot() result: "iVBORw0KGgoAAAANSUhEUgAABDgAAAkkCAYAAAD508+vAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7L1LsyRJsib0qfkj4mRmPbrqNjPDDAiPDSLsYMUOYcGP4IfwA/g9iCCwAWEJIixgwWqEYUAQuchl+vat6srKzHNOPNzdlIU+zcLjZFZ1VXf1dHn3qYzwcLeHmprqp2pqavTbf/I3DAYYDAAAEQgEgAAAzHq/vyg9RaS34l/S36Gf88XMAEuN98r3d4gAfcbeq/KlKb8UaTcD1hNpHxEKEVAKirUrtc364V8LgQqhUEEpxdvh9PGy234xGFwZtVZUrgBH3/zdO6S0H2utqFtNNET0iRnMjFqNdixtKNGnGMegABklSL9rmbDyifx+1fYzV69PaB7Nl3u1GTehf0Epg9Msyrb6mq4KvbRs71dlpxVLZfpcfG5ImXlHx9Gff4HYNnbS5gIqwe9F78P5hLCuKy7nC56fn/H8/IzlunjV3i2i9E36KyMh98swYBwHTPMBD8cjjq9e4Xg8Yp5nlDKA7X86L5TJm37Ytxibfrzbi709LzAeEQgFVEp6KuYeCcMIrQajl80NuTeOI8ZxQBkGlDJgGAqGMmAYBozDgGEcMY0jpnHCPE+YphnjOMoz44BxkHvzPPtv4zBiGPXdaYryqR+7AhRK7EX6f5UJRCAqJqLAwiSoXKO/RDCWyfOs1g21VmxbRd02bHVDrQyuFZVlrmzrinVZsSwrlmXBuq5Y11XnUeLd9E7datRfgG2rWNarll9BjDSvASoFwzBgKAWlkI/sUKRfxNJWacuC6+WCy/mMy+mM8/mEy/mM5XrFuizYtg1cqzAYMYgIw0AYVOYZIbkytk3aY30hMIgQzynrmUwhlTFQOd3MTxsaCpka/IdmnIiKymDjv2Z0AUBouW3YagXXkEku+YgakVNZ5XOWXVJx08Cgt/Cw8Jy0i5UuADvvWS0i/yu2umFbtxvasfEWWMYXpn50...
+2026-01-02 21:39:11:009 [dd6993ab][HTTP] <-- GET /session/dd6993ab-22dc-4a3a-a725-5756d4538a79/screenshot 200 2296 ms - 2818908 
+2026-01-02 21:39:11:040 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Got response with status 200: {"sessionId":"970ce5fc-d67a-4428-a608-6a17999f6d2d","value":{"height":2340,"width":1080}}
+2026-01-02 21:39:11:046 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Matched '/session/dd6993ab-22dc-4a3a-a725-5756d4538a79/source' to command name 'getPageSource'
+2026-01-02 21:39:11:047 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Proxying [GET /session/dd6993ab-22dc-4a3a-a725-5756d4538a79/source] to [GET http://127.0.0.1:8200/session/970ce5fc-d67a-4428-a608-6a17999f6d2d/source] with no body
+2026-01-02 21:39:11:053 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Responding to client with driver.getWindowRect() result: {"width":1080,"height":2340,"x":0,"y":0}
+2026-01-02 21:39:11:061 [dd6993ab][HTTP] <-- GET /session/dd6993ab-22dc-4a3a-a725-5756d4538a79/window/rect 200 2284 ms - 50 
+2026-01-02 21:39:11:451 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Got response with status 200: {"sessionId":"970ce5fc-d67a-4428-a608-6a17999f6d2d","value":"<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>\r\n<hierarchy index=\"0\" class=\"hierarchy\" rotation=\"0\" width=\"1080\" height=\"2264\">\r\n  <android.widget.FrameLayout index=\"0\" package=\"com.oppo.launcher\" class=\"android.widget.FrameLayout\" text=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2340]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"184\">\r\n    <android.widget.LinearLayout index=\"0\" package=\"com.oppo.launcher\" class=\"android.widget.LinearLayout\" text=\"\" checkable=\"false\" checked=\"false\" ...
+2026-01-02 21:39:11:452 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Replacing sessionId 970ce5fc-d67a-4428-a608-6a17999f6d2d with dd6993ab-22dc-4a3a-a725-5756d4538a79
+2026-01-02 21:39:11:455 [dd6993ab][HTTP] <-- GET /session/dd6993ab-22dc-4a3a-a725-5756d4538a79/source 200 2658 ms - 71174 
+2026-01-02 21:39:15:054 [dd6993ab][HTTP] --> DELETE /session/dd6993ab-22dc-4a3a-a725-5756d4538a79 
+2026-01-02 21:39:15:055 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Calling AppiumDriver.deleteSession() with args: ["dd6993ab-22dc-4a3a-a725-5756d4538a79"]
+2026-01-02 21:39:15:055 [dd6993ab][AppiumDriver@799a] Event 'quitSessionRequested' logged at 1767389955055 (03:09:15 GMT+0530 (India Standard Time))
+2026-01-02 21:39:15:056 [dd6993ab][AppiumDriver@799a] Removing session dd6993ab-22dc-4a3a-a725-5756d4538a79 from our master session list
+2026-01-02 21:39:15:057 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Deleting UiAutomator2 session
+2026-01-02 21:39:15:057 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Deleting UiAutomator2 server session
+2026-01-02 21:39:15:058 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Proxying [DELETE /] to [DELETE http://127.0.0.1:8200/session/970ce5fc-d67a-4428-a608-6a17999f6d2d] with no body
+2026-01-02 21:39:15:084 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Got response with status 200: {"sessionId":"970ce5fc-d67a-4428-a608-6a17999f6d2d","value":null}
+2026-01-02 21:39:15:094 [dd6993ab][ADB] Getting IDs of all 'io.appium.uiautomator2.server' processes
+2026-01-02 21:39:15:096 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell ps --help'
+2026-01-02 21:39:15:186 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] [Instrumentation] io.appium.uiautomator2.server.test.AppiumUiAutomator2Server:.
+2026-01-02 21:39:15:187 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] [Instrumentation] 
+2026-01-02 21:39:15:187 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] [Instrumentation] Time: 8.608
+2026-01-02 21:39:15:187 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] [Instrumentation] 
+2026-01-02 21:39:15:187 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] [Instrumentation] OK (1 test)
+2026-01-02 21:39:15:188 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] [Instrumentation] 
+2026-01-02 21:39:15:188 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] [Instrumentation] 
+2026-01-02 21:39:15:216 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell ps -A'
+2026-01-02 21:39:15:424 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] [Instrumentation] The process has exited with code null, signal SIGTERM
+2026-01-02 21:39:15:427 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell am force-stop io.appium.uiautomator2.server'
+2026-01-02 21:39:15:463 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell am force-stop io.appium.uiautomator2.server.test'
+2026-01-02 21:39:15:617 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell dumpsys activity services io.appium.settings/.recorder.RecorderService'
+2026-01-02 21:39:15:645 [dd6993ab][ADB] Removing forwarded port socket connection: 8200 
+2026-01-02 21:39:15:646 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 forward --remove tcp:8200'
+2026-01-02 21:39:15:741 [dd6993ab][38;5;-58m[AndroidUiautomator2Driver@9224] Restoring hidden api policy to the device default configuration
+2026-01-02 21:39:15:742 [dd6993ab][ADB] Running 'C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s 106cdf29 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy''
+2026-01-02 21:39:16:277 [dd6993ab][ADB] Failed to delete keys 'hidden_api_policy_pre_p_apps,hidden_api_policy_p_apps,hidden_api_policy'. Original error: Error executing adbExec. Original error: 'Command ''C:\Users\Puneet\AppData\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s 106cdf29 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 255'; Command output: 
+Exception occurred while executing 'delete':
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+	at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2393)
+	at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1428)
+	at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1420)
+	at com.android.providers.settings.SettingsProvider.deleteGlobalSetting(SettingsProvider.java:1391)
+	at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:576)
+	at android.content.ContentProvider.call(ContentProvider.java:2448)
+	at android.content.ContentProvider$Transport.call(ContentProvider.java:517)
+	at com.android.providers.settings.SettingsService$MyShellCommand.deleteForUser(SettingsService.java:399)
+	at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:281)
+	at android.os.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:98)
+	at android.os.ShellCommand.exec(ShellCommand.java:44)
+	at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+	at android.os.Binder.shellCommand(Binder.java:936)
+	at android.os.Binder.onTransact(Binder.java:820)
+	at android.os.Binder.execTransactInternal(Binder.java:1166)
+	at android.os.Binder.execTransact(Binder.java:1130)
+
+Exception occurred while executing 'delete':
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+	at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2393)
+	at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1428)
+	at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1420)
+	at com.android.providers.settings.SettingsProvider.deleteGlobalSetting(SettingsProvider.java:1391)
+	at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:576)
+	at android.content.ContentProvider.call(ContentProvider.java:2448)
+	at android.content.ContentProvider$Transport.call(ContentProvider.java:517)
+	at com.android.providers.settings.SettingsService$MyShellCommand.deleteForUser(SettingsService.java:399)
+	at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:281)
+	at android.os.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:98)
+	at android.os.ShellCommand.exec(ShellCommand.java:44)
+	at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+	at android.os.Binder.shellCommand(Binder.java:936)
+	at android.os.Binder.onTransact(Binder.java:820)
+	at android.os.Binder.execTransactInternal(Binder.java:1166)
+	at android.os.Binder.execTransact(Binder.java:1130)
+
+Exception occurred while executing 'delete':
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+	at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2393)
+	at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1428)
+	at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1420)
+	at com.android.providers.settings.SettingsProvider.deleteGlobalSetting(SettingsProvider.java:1391)
+	at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:576)
+	at android.content.ContentProvider.call(ContentProvider.java:2448)
+	at android.content.ContentProvider$Transport.call(ContentProvider.java:517)
+	at com.android.providers.settings.SettingsService$MyShellCommand.deleteForUser(SettingsService.java:399)
+	at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:281)
+	at android.os.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:98)
+	at android.os.ShellCommand.exec(ShellCommand.java:44)
+	at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+	at android.os.Binder.shellCommand(Binder.java:936)
+	at android.os.Binder.onTransact(Binder.java:820)
+	at android.os.Binder.execTransactInternal(Binder.java:1166)
+	at android.os.Binder.execTransact(Binder.java:1130)
+
+2026-01-02 21:39:16:278 [dd6993ab][Logcat] Stopping logcat capture
+2026-01-02 21:39:16:297 [dd6993ab][AppiumDriver@799a] Event 'quitSessionFinished' logged at 1767389956297 (03:09:16 GMT+0530 (India Standard Time))
+2026-01-02 21:39:16:298 [dd6993ab][AppiumDriver@799a] Received response: null
+2026-01-02 21:39:16:304 [dd6993ab][AppiumDriver@799a] But deleting session, so not returning
+2026-01-02 21:39:16:304 [dd6993ab][AppiumDriver@799a] Responding to client with driver.deleteSession() result: null
+2026-01-02 21:39:16:309 [dd6993ab][HTTP] <-- DELETE /session/dd6993ab-22dc-4a3a-a725-5756d4538a79 200 1250 ms - 14 
+2026-01-02 21:39:55:435 [Appium] Received SIGINT - shutting down
